@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flipkart Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <div class="logo">Mega Mart</div>
+  <input type="text" id="search" placeholder="Search for products...">
+  <button onclick="searchProduct()">Search</button>
+  <div class="cart" onclick="toggleCart()">
+    🛒 Cart (<span id="cart-count">0</span>)
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Big Savings Sale!</h1>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories">
+  <div class="category">Mobiles</div>
+  <div class="category">Fashion</div>
+  <div class="category">Electronics</div>
+  <div class="category">Home</div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="product-list"></section>
+
+<!-- CART SIDEBAR -->
+<div class="cart-sidebar" id="cart-sidebar">
+  <h2>Your Cart</h2>
+  <div id="cart-items"></div>
+  <h3>Total: ₹<span id="total">0</span></h3>
+  <button onclick="checkout()">Checkout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
